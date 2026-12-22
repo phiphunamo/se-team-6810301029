@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36728558/README.md)
 # ร้านค้าออนไลน์สำหรับร้านเล็ก (se-team-6810301029)
 
 [![ci](https://github.com/phiphunamo/se-team-6810301029/actions/workflows/ci.yml/badge.svg)](https://github.com/phiphunamo/se-team-6810301029/actions/workflows/ci.yml)
