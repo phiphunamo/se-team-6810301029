@@ -59,3 +59,13 @@ mvnw.cmd -B verify    # Windows
 - Backlog: Claude Opus 5.5 ร่าง ทีมตรวจทีละ story ดู [docs/ai/backlog-review.md](docs/ai/backlog-review.md)
 - README นี้: Claude จัดโครงและร่างตารางความเสี่ยง และร่าง Vision จาก docs/intent/product.md phiphunamo ให้ระดับโอกาส ส่วนระดับผลกระทบ Claude เสนอและ phiphunamo ตรวจ
 - Feature 3 เรื่อง (ตะกร้า จ่ายเงิน ส่งของ): Claude เขียน feature โค้ด และ step definitions ทีมตรวจใน pull request #7 ดู [docs/ai/features.md](docs/ai/features.md)
+## สรุปงาน Iteration 0
+
+เขียน intent ก่อน แล้วใช้ AI ร่าง backlog ทีมตรวจจนเหลือ 6 story รวม 14 points
+story ที่มี storyboard และ feature แล้วคือ S2, S3 และ S5 รันผ่านใน GitHub Actions
+ยังไม่ได้ทำ: คำยืนยันจาก customer proxy, หน้าเว็บ, ฐานข้อมูล และการต่อ PromptPay จริง
+
+## อ้างอิง
+
+1. Cucumber, "Gherkin Reference", https://cucumber.io/docs/gherkin/reference/ (รูปแบบไฟล์ feature)
+2. GitHub Docs, "Planning and tracking with Projects", https://docs.github.com/en/issues/planning-and-tracking-with-projects (บอร์ด)
