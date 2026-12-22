@@ -58,3 +58,4 @@ mvnw.cmd -B verify    # Windows
 
 - Backlog: Claude Opus 5.5 ร่าง ทีมตรวจทีละ story ดู [docs/ai/backlog-review.md](docs/ai/backlog-review.md)
 - README นี้: Claude จัดโครงและร่างตารางความเสี่ยง และร่าง Vision จาก docs/intent/product.md phiphunamo ให้ระดับโอกาส ส่วนระดับผลกระทบ Claude เสนอและ phiphunamo ตรวจ
+- Feature 3 เรื่อง (ตะกร้า จ่ายเงิน ส่งของ): Claude เขียน feature โค้ด และ step definitions ทีมตรวจใน pull request #7 ดู [docs/ai/features.md](docs/ai/features.md)
