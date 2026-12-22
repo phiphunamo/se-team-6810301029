@@ -1,4 +1,7 @@
+[README.md](https://github.com/user-attachments/files/36728558/README.md)
 # ร้านค้าออนไลน์สำหรับร้านเล็ก (se-team-6810301029)
+
+[![ci](https://github.com/phiphunamo/se-team-6810301029/actions/workflows/ci.yml/badge.svg)](https://github.com/phiphunamo/se-team-6810301029/actions/workflows/ci.yml)
 
 โครงงานวิชา 310-2205 วิศวกรรมซอฟต์แวร์ ภาคการศึกษา 2/2569
 
@@ -59,6 +62,7 @@ mvnw.cmd -B verify    # Windows
 - Backlog: Claude Opus 5.5 ร่าง ทีมตรวจทีละ story ดู [docs/ai/backlog-review.md](docs/ai/backlog-review.md)
 - README นี้: Claude จัดโครงและร่างตารางความเสี่ยง และร่าง Vision จาก docs/intent/product.md phiphunamo ให้ระดับโอกาส ส่วนระดับผลกระทบ Claude เสนอและ phiphunamo ตรวจ
 - Feature 3 เรื่อง (ตะกร้า จ่ายเงิน ส่งของ): Claude เขียน feature โค้ด และ step definitions ทีมตรวจใน pull request #7 ดู [docs/ai/features.md](docs/ai/features.md)
+
 ## สรุปงาน Iteration 0
 
 เขียน intent ก่อน แล้วใช้ AI ร่าง backlog ทีมตรวจจนเหลือ 6 story รวม 14 points
