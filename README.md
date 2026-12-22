@@ -1,73 +1,60 @@
-# Rotten Potatoes (310-2205 วิศวกรรมซอฟต์แวร์ 2/2569)
+# ร้านค้าออนไลน์สำหรับร้านเล็ก (se-team-6810301029)
 
-Template repository for Lab L1 (310-2205 Software Engineering, semester 2/2569).
+โครงงานวิชา 310-2205 วิศวกรรมซอฟต์แวร์ ภาคการศึกษา 2/2569
 
-![ci](https://github.com/<you>/<repo>/actions/workflows/ci.yml/badge.svg)
+## Vision
 
-แก้ `<you>/<repo>` ในบรรทัดบนเป็นชื่อ GitHub และชื่อ repository ของคุณ
-(Replace `<you>/<repo>` above with your GitHub user and repository name.)
+| คำสำคัญ | ของเรา |
+|---|---|
+| For | เจ้าของร้านเล็กที่ขายผ่านแชต |
+| Who | เจอปัญหาออเดอร์หาย นับสต็อกผิด และต้องเช็กสลิปโอนเงินเองทีละใบ |
+| The, Is | ร้านค้าออนไลน์สำหรับร้านเดียว |
+| That | รวมออเดอร์ที่จ่ายเงินแล้วไว้ในรายการเดียว ของที่ต้องส่งจึงไม่ตกหล่น |
+| Unlike | การขายผ่านแชต |
+| Our product | ให้ลูกค้าเห็นราคาและจำนวนที่เหลือ จ่ายด้วย PromptPay QR และเช็กได้ว่าของถึงไหนแล้ว |
 
-## เริ่มที่นี่ (Start here)
+สถานะ: ร่าง รอ customer proxy ยืนยัน
 
-1. เข้าสู่ระบบ GitHub แล้วกดปุ่ม **Use this template** ด้านขวาบน เลือก **Create a new repository**
-2. Owner = บัญชีของคุณ, Repository name = `rottenpotatoes-<รหัสนักศึกษา>`, Public, ไม่ติ๊ก Include all branches แล้วกด **Create repository from template**
-3. เปิด IntelliJ IDEA กด **Clone Repository**, เลือก GitHub ด้านซ้าย, เลือก repository ใหม่ของคุณ, กด Clone แล้วกด **Trust Project**
-4. เปิด Terminal ใน IntelliJ แล้วรัน `./mvnw -B verify` (Windows: `mvnw.cmd -B verify`) ต้องจบด้วย `BUILD SUCCESS`
-5. ทำ Lab L1 ตามสไลด์ แล้วกรอก `docs/L1.md`
+## Backlog
 
-(Sign in, use this template to create `rottenpotatoes-<student id>` under your own account, clone it in IntelliJ IDEA, run `./mvnw -B verify`, then follow the L1 slides.)
+[Board ของทีม](https://github.com/users/phiphunamo/projects/2) · [Issues](https://github.com/phiphunamo/se-team-6810301029/issues)
+
+| ลำดับ | Story | ผู้ใช้ | Points |
+|---|---|---|---|
+| 1 | S1 Browse products | ลูกค้า | 2 |
+| 2 | S2 Add to cart | ลูกค้า | 2 |
+| 3 | S3 Pay with PromptPay QR | ลูกค้า | 3 |
+| 4 | S5 See orders and mark shipped | เจ้าของร้าน | 2 |
+| 5 | S4 Add and edit products | เจ้าของร้าน | 3 |
+| 6 | S6 Check my order | ลูกค้า | 2 |
+
+รวม 14 points ยังไม่มี velocity เพราะเริ่มวัดเมื่อถึง Iteration 1
+
+## ตารางความเสี่ยง
+
+| ความเสี่ยง | โอกาส | ผลกระทบ | ป้องกัน (mitigation) | เฝ้าดู (monitoring) | แผนสำรอง (contingency) |
+|---|---|---|---|---|---|
+| ลูกค้าสองคนจ่ายเงินซื้อชิ้นสุดท้ายพร้อมกัน | สูง | กลาง | ตกลงกับ customer proxy ว่าตัดหรือจองสต็อกตอนไหน | มีออเดอร์ที่จ่ายแล้วแต่ของหมด | เจ้าของร้านติดต่อลูกค้าเพื่อคืนเงินหรือรอของ |
+| บริการ PromptPay ช้าหรือล่ม | กลาง | สูง | ออเดอร์คงสถานะ Unpaid จนกว่าจะได้รับการยืนยัน | จำนวนออเดอร์ที่ค้าง Unpaid | ให้ลูกค้าลองจ่ายใหม่ |
+| ชื่อ เบอร์โทร หรือที่อยู่ลูกค้ารั่ว | ต่ำ | สูง | เก็บเฉพาะข้อมูลที่ใช้ส่งของ และไม่ใส่ข้อมูลจริงใน repo หรือ prompt | ตรวจทุก pull request ว่าไม่มีข้อมูลจริง | ลบข้อมูล แจ้งผู้สอนและผู้ที่ได้รับผลกระทบ |
+| สมาชิกหายกลางภาค | กลาง | กลาง | ให้คนอื่นใน repo review pull request และสลับคู่ทุก iteration | story ค้างที่ Started นานผิดปกติ | ลดขอบเขตและแจ้งผู้สอน |
 
 ## วิธี build
 
-How to build. Requires JDK 25 (check with `java -version`).
+ต้องใช้ JDK 25 (ตรวจด้วย `java -version`)
 
 ```bash
 ./mvnw -B verify      # macOS / Linux
 mvnw.cmd -B verify    # Windows
 ```
 
-## โครงสร้าง
+## เอกสาร
 
-Project structure.
+- [Intent](docs/intent/product.md)
+- [ร่าง backlog](docs/ai/backlog-draft.md) และ [ผลตรวจของทีม](docs/ai/backlog-review.md)
+- Storyboard: [Add to cart](https://github.com/thanapol-sc/rottenpotatoes-pair-6810301026A-6810301010B/blob/main/docs/lofi/story-2-add-to-cart.jpg) และ [Pay with PromptPay QR](https://github.com/thanapol-sc/rottenpotatoes-pair-6810301026A-6810301010B/blob/main/docs/lofi/story-3-pay-promptpay.jpg)
 
-```
-.devcontainer/devcontainer.json   ตั้งค่า Dev Container / Codespaces (JDK 25)
-.github/workflows/ci.yml          CI: build + test + coverage ทุกครั้งที่ push
-.mvn/wrapper/, mvnw, mvnw.cmd     Maven Wrapper (ไม่ต้องติดตั้ง Maven เอง)
-docs/L1.md                        lab passport ของ L1 ที่ต้องกรอก
-docs/AI_LOG.md                    บันทึกการใช้ AI
-pom.xml                           ไฟล์ build: Java 25, Spring Boot 4.1.2, JaCoCo, Checkstyle
-src/main/java/.../Greeting.java   class ตัวอย่างให้ build เขียวตั้งแต่วันแรก
-src/test/java/.../GreetingTest.java  test ตัวอย่าง (JUnit 6 + AssertJ)
-```
+## AI used for
 
-## L1 checklist
-
-Lab L1 checklist.
-
-- [ ] build เขียว: `./mvnw -B verify` ผ่านบนเครื่องของคุณ (build is green)
-- [ ] commit แดง: เพิ่ม `FizzBuzzTest` แล้ว commit ตอนที่ test ยังไม่ผ่าน (red commit)
-- [ ] commit เขียว: เขียน `FizzBuzz` ให้ test ผ่าน แล้ว commit (green commit)
-- [ ] push แล้ว CI เขียวบน GitHub (push and CI is green)
-- [ ] กรอก `docs/L1.md` ครบ (lab passport filled in)
-
-## ที่มาของเครื่องมือ
-
-Where the tools come from. ทุกรายการดาวน์โหลดจากผู้พัฒนาโดยตรงผ่าน HTTPS (checked 6 Nov 2026).
-
-| เครื่องมือ (tool) | ผู้ดูแล (maintainer) | แหล่ง (source) |
-|---|---|---|
-| JDK 25 Eclipse Temurin | Eclipse Adoptium | adoptium.net; Windows `winget install EclipseAdoptium.Temurin.25.JDK`; macOS `brew install --cask temurin@25` |
-| Git | Git project, Git for Windows | git-scm.com (macOS: Xcode Command Line Tools) |
-| IntelliJ IDEA (free, unified since 2025.3) | JetBrains | jetbrains.com/idea |
-| Apache Maven 3.9.11 | Apache Software Foundation | `mvnw` downloads it from repo.maven.apache.org and checks the SHA-256 pinned in `.mvn/wrapper/maven-wrapper.properties` |
-| Spring Boot 4.1.2, JUnit 6.0.3, AssertJ 3.27.7, Mockito 5.23.0, JaCoCo 0.8.14, maven-checkstyle-plugin 3.6.0 | Spring team (Broadcom), JUnit, AssertJ, Mockito, EclEmma, Apache Maven, Checkstyle | Maven Central, versions from the Spring Boot BOM (`./mvnw dependency:tree`) |
-| GitHub Actions `actions/checkout@v7`, `actions/setup-java@v6`, `actions/upload-artifact@v7` | GitHub | github.com/actions |
-| Dev container `mcr.microsoft.com/devcontainers/java:25`; VS Code extensions Extension Pack for Java (Microsoft), Spring Boot Tools (VMware), Cucumber (Cucumber) | Microsoft, VMware, Cucumber | mcr.microsoft.com, marketplace.visualstudio.com |
-
-ถ้าเพิ่ม dependency ใหม่ ให้ตรวจผู้ดูแลและแหล่งแบบเดียวกัน แล้วบันทึกใน `docs/L1.md` (Before adding a dependency, check its maintainer and source the same way and record it.)
-
-## นโยบาย AI ขั้น R0
-
-AI policy, level R0: ถามให้ AI อธิบายได้ แต่ห้ามวางcode หรือ test ที่ AI เขียนให้ และให้เขียนบรรทัด `AI used for: … / none` ใน `docs/L1.md`
-(Ask AI to explain, never paste AI-written code or tests; record it in the `AI used for:` line.)
+- Backlog: Claude Opus 5.5 ร่าง ทีมตรวจทีละ story ดู [docs/ai/backlog-review.md](docs/ai/backlog-review.md)
+- README นี้: Claude จัดโครงและร่างตารางความเสี่ยง และร่าง Vision จาก docs/intent/product.md phiphunamo ให้ระดับโอกาส ส่วนระดับผลกระทบ Claude เสนอและ phiphunamo ตรวจ
