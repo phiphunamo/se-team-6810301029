@@ -52,7 +52,7 @@ mvnw.cmd -B verify    # Windows
 
 - [Intent](docs/intent/product.md)
 - [ร่าง backlog](docs/ai/backlog-draft.md) และ [ผลตรวจของทีม](docs/ai/backlog-review.md)
-- Storyboard: [Add to cart](https://github.com/thanapol-sc/rottenpotatoes-pair-6810301026A-6810301010B/blob/main/docs/lofi/story-2-add-to-cart.jpg) และ [Pay with PromptPay QR](https://github.com/thanapol-sc/rottenpotatoes-pair-6810301026A-6810301010B/blob/main/docs/lofi/story-3-pay-promptpay.jpg)
+- Storyboard: [Add to cart](https://github.com/thanapol-sc/rottenpotatoes-pair-6810301026A-6810301010B/blob/main/docs/lofi/story-2-add-to-cart.jpg), [Pay with PromptPay QR](https://github.com/thanapol-sc/rottenpotatoes-pair-6810301026A-6810301010B/blob/main/docs/lofi/story-3-pay-promptpay.jpg) และ [See orders and mark shipped](docs/story-5-mark-shipped.jpg)
 
 ## AI used for
 
